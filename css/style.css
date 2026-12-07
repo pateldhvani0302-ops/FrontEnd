@@ -144,3 +144,4 @@ footer { text-align: center; color: #777; padding: 20px; font-size: 0.9rem; }
     .lessons-page, .cart-page { grid-template-columns: 1fr; }
     .controls { position: static; }
 }
+.sold-out { color: #c92a2a; font-weight: 700; }

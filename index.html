@@ -71,6 +71,7 @@
                     <p><strong>Location:</strong> {{ lesson.location }}</p>
                     <p><strong>Price:</strong> £{{ lesson.price }}</p>
                     <p><strong>Spaces:</strong> {{ spacesLeft(lesson) }}</p>
+                                        <p v-if="spacesLeft(lesson) === 0" class="sold-out">Sold out</p>
 
                     <!-- Always visible; disabled once no spaces are left -->
                     <button class="add-btn" v-on:click="addToCart(lesson)" v-bind:disabled="!canAddToCart(lesson)">
