@@ -14,7 +14,7 @@ const { createApp } = Vue;
 const app = createApp({
     data() {
         return {
-            sitename: "After School Classes",
+            sitename: "Dhvani's After School Club",
             lessons: [],        // lessons currently displayed (all, search results, or one teacher's)
             allLessons: [],     // every lesson, used to show cart details and to work out new spaces
             teachers: [],
