@@ -87,7 +87,7 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
 .lesson-body h2 { margin: 0 0 8px; font-size: 1.2rem; color: #2b3a67; }
 .lesson-body p { margin: 2px 0; }
 
-.add-btn { margin-top: auto; background: #2b8a3e; color: #fff; }
+.add-btn { margin-top: auto; background: #2a9d8f; color: #fff; }
 .lesson-body .add-btn { margin-top: 12px; }
 
 /* ---------- Cart page ---------- */
