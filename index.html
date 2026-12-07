@@ -86,8 +86,7 @@
     <main v-else class="cart-page">
 
         <section class="cart">
-            <h2><i class="fa-solid fa-cart-shopping"></i> Shopping Cart</h2>
-
+            <h2><i class="fa-solid fa-cart-shopping"></i> Shopping Cart ({{ cartItemCount }})</h2>
             <p v-if="cartItemCount === 0" class="info">Your cart is empty.</p>
 
             <div class="cart-item" v-for="item in cartItems" v-bind:key="item.lesson._id">
