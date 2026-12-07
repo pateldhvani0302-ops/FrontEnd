@@ -37,8 +37,8 @@
             <!-- Search (challenge): results come from the back-end GET /search?q= -->
             <h3><i class="fa-solid fa-magnifying-glass"></i> Search</h3>
             <input type="text" v-model="searchText" v-on:input="onSearchInput"
-                   placeholder="Subject, location, price...">
-
+                         placeholder="Search lessons...">
+                         
             <!-- Teachers (challenge): results come from GET /teachers/:id/lessons -->
             <h3><i class="fa-solid fa-chalkboard-user"></i> Teacher</h3>
             <select v-model="selectedTeacher" v-on:change="onTeacherChange">
